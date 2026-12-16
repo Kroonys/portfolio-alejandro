@@ -7,7 +7,7 @@
 
   // Un texto puede ser una cadena o { es, en, fr }; si falta la traducción, se usa el español.
   const tr = (v) => (v && typeof v === 'object' ? v[idioma] || v.es || v.en || v.fr || '' : v || '');
-  const ruta = (p) => (/^https?:/.test(p) ? p : raiz + p);
+  const ruta = (p) => (/^(https?|blob):/.test(p) ? p : raiz + p);
 
   function el(etiqueta, atributos = {}, ...hijos) {
     const n = document.createElement(etiqueta);
@@ -40,7 +40,8 @@
       pantalla.className = 'pantalla';
       pantalla.style.backgroundImage = '';
       if (!video.archivo && !ext) {
-        pantalla.replaceChildren(el('img', { src: ruta(video.imagen), alt: titulo, loading: 'lazy' }));
+        pantalla.className = 'pantalla foto'; // sin vídeo, la imagen sale entera
+        pantalla.replaceChildren(video.imagen ? el('img', { src: ruta(video.imagen), alt: titulo, loading: 'lazy' }) : '');
         return;
       }
       const deInstagram = ext?.tipo === 'instagram';
@@ -102,9 +103,25 @@
     }
   });
 
+  // ——— Mi historia: el botón de la portada abre el vídeo
+  const primer = $('primer');
+  if (primer) {
+    const abrir = montar(primer, C.historia || {});
+    $('empezar')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      abrir();
+      primer.scrollIntoView({ block: 'center' });
+    });
+    for (const v of C.infancia || []) {
+      const p = el('div');
+      $('infancia').append(el('figure', {}, p, el('figcaption', {}, v.ano ? el('b', {}, v.ano) : '', tr(v.titulo))));
+      montar(p, v);
+    }
+  }
+
   // ——— Vídeos: monitor y lista
-  const videos = C.videos || [];
   const pantalla = $('pantalla');
+  const videos = pantalla ? C.videos || [] : [];
   const lista = $('escaleta');
 
   function elegir(i, reproducir) {
@@ -132,11 +149,10 @@
     lista.append(el('li', {}, boton));
   });
   if (videos.length) elegir(0, false);
-  else $('videos').hidden = true;
 
   // ——— Fotos: filas ajustadas al ancho, sin recortar, sea cual sea el número de fotos
   const ALTO = 0.42; // alto ideal de una fila, en proporción al ancho de la página
-  const fotos = (C.fotos || []).map((f) => {
+  const fotos = ($('fotos') && C.fotos || []).map((f) => {
     const img = el('img', { src: ruta(f.imagen), alt: tr(f.pie), width: f.ancho, height: f.alto, loading: 'lazy' });
     const figura = el('figure', {}, img, tr(f.pie) ? el('figcaption', {}, tr(f.pie), f.credito ? el('small', {}, f.credito) : '') : '');
     const foto = { figura, r: f.ancho && f.alto ? f.ancho / f.alto : 0.8 };
@@ -164,18 +180,11 @@
     }));
   }
   if (fotos.length) repartir();
-  else $('fotos').hidden = true;
-
-  // ——— Infancia
-  for (const v of C.infancia || []) {
-    const p = el('div');
-    $('infancia').append(el('figure', {}, p, el('figcaption', {}, el('b', {}, v.ano || ''), tr(v.titulo))));
-    montar(p, v);
-  }
+  else if ($('fotos')) $('fotos').hidden = true;
 
   // ——— Portada y contacto
   const portada = $('portada');
-  // El punto de encuadre (la cara, marcada en el editor) se lleva al centro y al primer tercio, por encima del nombre.
+  // El punto de encuadre (la cara, marcada en el admin) se lleva al centro y al primer tercio, por encima del nombre.
   function encuadrar() {
     const { clientWidth: w, clientHeight: h, naturalWidth: nw, naturalHeight: nh } = portada;
     if (!nw || !h) return;
@@ -187,8 +196,6 @@
   }
   portada.addEventListener('load', encuadrar);
   new ResizeObserver(encuadrar).observe(portada);
-  if (C.portada && C.portada !== 'fotos/la-palma.jpg') portada.alt = 'Alejandro Rodríguez';
-  portada.src = ruta(C.portada || 'fotos/la-palma.jpg');
   if (C.correo) {
     for (const a of document.querySelectorAll('[data-asunto]')) {
       a.href = `mailto:${C.correo}?subject=${encodeURIComponent(a.dataset.asunto)}`;
@@ -196,7 +203,4 @@
     }
     $('direccion').textContent = C.correo;
   }
-  if (C.linkedin) $('linkedin').href = C.linkedin;
-  if (C.instagram) $('instagram').href = C.instagram;
-  $('legal').textContent = C.legal || '';
 })();

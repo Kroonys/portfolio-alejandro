@@ -1,0 +1,493 @@
+{
+  "dominio": "https://kroonys.github.io/portfolio-alejandro",
+  "borrador": true,
+  "ocultas": [],
+  "portada": {
+    "alt": {
+      "es": "Alejandro Rodríguez a los 8 años, con chándal rojo y blanco y un micrófono en la mano, en un vídeo doméstico del 31 de marzo de 2002",
+      "en": "Alejandro Rodríguez at the age of 8, in a red and white tracksuit, speaking into a microphone in a home video dated 31 March 2002",
+      "fr": "Alejandro Rodríguez à 8 ans, en survêtement rouge et blanc, un micro à la main, dans une vidéo familiale du 31 mars 2002"
+    },
+    "oficio": {
+      "es": "Periodista multimedia",
+      "en": "Multimedia journalist",
+      "fr": "Journaliste multimédia"
+    },
+    "linea": {
+      "es": "Televisión, medios digitales y redes sociales. Trabajo para España y para Francia, desde Nantes.",
+      "en": "Television, digital media and social. I work for newsrooms in Spain and France, from Nantes.",
+      "fr": "Télévision, médias numériques et réseaux sociaux. Je travaille pour la France et l’Espagne, depuis Nantes."
+    },
+    "ver": {
+      "es": "Mi crónica a los 8 años",
+      "en": "My report, aged 8",
+      "fr": "Ma chronique à 8 ans"
+    },
+    "contacto": {
+      "es": "Contactar",
+      "en": "Get in touch",
+      "fr": "Me contacter"
+    },
+    "faldon": {
+      "es": "He trabajado en",
+      "en": "I have worked for",
+      "fr": "J’ai travaillé pour"
+    },
+    "cadenas": [
+      "El Programa de AR",
+      "TardeAR",
+      "Cuatro al día",
+      "En el punto de mira",
+      "Informativos Telecinco",
+      "Noticias Cuatro",
+      "8tv",
+      "betevé"
+    ]
+  },
+  "historia": {
+    "titulo": {
+      "es": "«Papá, ¿me puedes grabar como si estuviera haciendo una cosa de la televisión?»",
+      "en": "“Dad, can you film me as if I were doing something on TV?”",
+      "fr": "« Papa, tu peux me filmer comme si je faisais un truc à la télé ? »"
+    },
+    "intro": {
+      "es": "31 de marzo de 2002. Tengo 8 años, un micrófono y un tema: las plantas del balcón de casa. Mi padre, cámara en mano, dice que sí. Sale una crónica de un minuto en la que ya está todo mi oficio.",
+      "en": "31 March 2002. I am 8, and I have a microphone and a story: the plants on our balcony. My father, camcorder in hand, says yes. The result is a one-minute report with my whole job already in it.",
+      "fr": "31 mars 2002. J’ai 8 ans, un micro et un sujet : les plantes du balcon. Mon père, caméscope en main, dit oui. Il en sort une chronique d’une minute où tout mon métier est déjà là."
+    },
+    "momentos": [
+      {
+        "minuto": "0:16",
+        "cita": {
+          "es": "«Hola, buenos días. Son las once y diez de la mañana.»",
+          "en": "“Hello, good morning. It is ten past eleven in the morning.”",
+          "fr": "« Bonjour. Il est onze heures dix du matin. »"
+        },
+        "texto": {
+          "es": "Saludar y situar. Primero dije las diez; lo corregí sobre la marcha.",
+          "en": "Say hello and set the scene. I said ten o’clock first, then corrected myself on the spot.",
+          "fr": "Saluer et situer. J’avais d’abord dit dix heures ; j’ai corrigé dans la foulée."
+        }
+      },
+      {
+        "minuto": "0:30",
+        "cita": {
+          "es": "«Os vais a preguntar por qué lo hemos puesto en un tiesto muy grande.»",
+          "en": "“You’ll be wondering why we’ve put it in a very big pot.”",
+          "fr": "« Vous allez vous demander pourquoi on l’a mis dans un très grand pot. »"
+        },
+        "texto": {
+          "es": "Adelantarse a la pregunta. La respuesta: porque el romero se pone muy, muy, muy grande.",
+          "en": "Get to the question before the viewer does. The answer: because rosemary grows very, very, very big.",
+          "fr": "Devancer la question. La réponse : parce que le romarin devient très, très, très grand."
+        }
+      },
+      {
+        "minuto": "0:54",
+        "cita": {
+          "es": "«Mañana volveremos otra vez a las 10.»",
+          "en": "“We’ll be back tomorrow at ten.”",
+          "fr": "« Demain, on revient à 10 heures. »"
+        },
+        "texto": {
+          "es": "Despedirse y dar cita para el día siguiente.",
+          "en": "Sign off, and tell people when to tune in again.",
+          "fr": "Rendre l’antenne et donner rendez-vous pour le lendemain."
+        }
+      }
+    ],
+    "final": {
+      "es": "Hoy las historias son otras, pero el guion es el mismo: situar, explicar por qué y volver mañana.",
+      "en": "The stories are different now, but the script is the same: set the scene, explain why, come back tomorrow.",
+      "fr": "Les histoires ont changé, pas le déroulé : situer, expliquer pourquoi et revenir demain."
+    }
+  },
+  "videos": {
+    "titulo": {
+      "es": "Sobre el terreno",
+      "en": "In the field",
+      "fr": "Sur le terrain"
+    },
+    "intro": {
+      "es": "Directos, investigación y entrevistas. Elige un vídeo y míralo con sonido.",
+      "en": "Live reporting, investigations and interviews. Pick a video and play it with sound.",
+      "fr": "Directs, enquêtes et interviews. Choisissez une vidéo et lancez-la avec le son."
+    }
+  },
+  "servicios": {
+    "titulo": {
+      "es": "Un periodista a los dos lados de la frontera",
+      "en": "One journalist on both sides of the border",
+      "fr": "Un journaliste des deux côtés de la frontière"
+    },
+    "francia": {
+      "pais": {
+        "es": "Francia",
+        "en": "France",
+        "fr": "France"
+      },
+      "para": {
+        "es": "Para medios españoles",
+        "en": "For Spanish newsrooms",
+        "fr": "Pour les médias espagnols"
+      },
+      "texto": {
+        "es": "Directos, conexiones y reportajes sobre la actualidad francesa, en español o en catalán. Vivo en Nantes.",
+        "en": "Live links and field reports on French news, in Spanish or Catalan. I live in Nantes.",
+        "fr": "Directs, duplex et reportages sur l’actualité française, en espagnol ou en catalan. Je vis à Nantes."
+      }
+    },
+    "espana": {
+      "pais": {
+        "es": "España",
+        "en": "Spain",
+        "fr": "Espagne"
+      },
+      "para": {
+        "es": "Para medios franceses",
+        "en": "For French newsrooms",
+        "fr": "Pour les médias français"
+      },
+      "texto": {
+        "es": "Directos, reportajes y entrevistas sobre la actualidad española, en francés. Es la que he cubierto a diario para Cuatro y Telecinco.",
+        "en": "Live links, reports and interviews on Spanish news, in French. It is the beat I have covered daily for Cuatro and Telecinco.",
+        "fr": "Directs, reportages et interviews sur l’actualité espagnole, en français. C’est celle que j’ai couverte au quotidien pour Cuatro et Telecinco."
+      }
+    },
+    "otros": [
+      {
+        "nombre": {
+          "es": "Coberturas en el extranjero",
+          "en": "Assignments abroad",
+          "fr": "Reportages à l’étranger"
+        },
+        "texto": {
+          "es": "Me desplazo a otros países y trabajo en francés, en inglés o en español.",
+          "en": "I travel to other countries and work in French, English or Spanish.",
+          "fr": "Je me déplace dans d’autres pays et je travaille en français, en anglais ou en espagnol."
+        }
+      },
+      {
+        "nombre": {
+          "es": "Vídeo para redes y medios digitales",
+          "en": "Video for social and digital media",
+          "fr": "Vidéo pour les réseaux et les médias numériques"
+        },
+        "texto": {
+          "es": "Piezas verticales pensadas para el móvil, con el mismo rigor que una pieza de informativo.",
+          "en": "Vertical pieces made for phones, held to the same standard as a news report.",
+          "fr": "Des formats verticaux pensés pour le téléphone, avec la même rigueur qu’un sujet de journal télévisé."
+        }
+      }
+    ]
+  },
+  "carrera": {
+    "titulo": {
+      "es": "De la radio local a Telecinco",
+      "en": "From local radio to Telecinco",
+      "fr": "De la radio locale à Telecinco"
+    },
+    "intro": {
+      "es": "Soy de Barcelona y vivo en Nantes. Empecé en la radio de Cerdanyola y en la televisión local de Barcelona, y llevo más de diez años contando la actualidad desde la calle: la erupción de La Palma, la DANA de Valencia, las protestas en la plaza de Sant Jaume o los pescadores del norte de Perú.",
+      "en": "I am from Barcelona and live in Nantes. I started out on Cerdanyola’s local radio and Barcelona’s local television, and have spent more than ten years reporting from the street: the La Palma eruption, the Valencia floods, the protests in Sant Jaume square, the fishermen of northern Peru.",
+      "fr": "Je viens de Barcelone et je vis à Nantes. J’ai débuté à la radio de Cerdanyola et à la télévision locale de Barcelone, et je raconte depuis plus de dix ans l’actualité depuis la rue : l’éruption de La Palma, les inondations de Valence, les manifestations de la place Sant Jaume ou les pêcheurs du nord du Pérou."
+    },
+    "puestos": [
+      {
+        "desde": "2025",
+        "hasta": "",
+        "programa": "El Programa de AR",
+        "cadena": "Telecinco",
+        "trabajo": {
+          "es": "Reportero de investigación",
+          "en": "Investigative reporter",
+          "fr": "Reporter d’investigation"
+        }
+      },
+      {
+        "desde": "2023",
+        "hasta": "2025",
+        "programa": "TardeAR",
+        "cadena": "Telecinco",
+        "trabajo": {
+          "es": "Reportero de investigación",
+          "en": "Investigative reporter",
+          "fr": "Reporter d’investigation"
+        }
+      },
+      {
+        "desde": "2019",
+        "hasta": "2023",
+        "programa": "Cuatro al día",
+        "cadena": "Cuatro",
+        "trabajo": {
+          "es": "Reportero",
+          "en": "Reporter",
+          "fr": "Reporter"
+        }
+      },
+      {
+        "desde": "2020",
+        "hasta": "2022",
+        "programa": "En el punto de mira",
+        "cadena": "Cuatro",
+        "trabajo": {
+          "es": "Reportero",
+          "en": "Reporter",
+          "fr": "Reporter"
+        }
+      },
+      {
+        "desde": "2016",
+        "hasta": "2019",
+        "programa": "Informativos Telecinco, Noticias Cuatro",
+        "cadena": "Mediaset España",
+        "trabajo": {
+          "es": "Redactor para Cataluña",
+          "en": "News writer, Catalonia",
+          "fr": "Rédacteur pour la Catalogne"
+        }
+      },
+      {
+        "desde": "2017",
+        "hasta": "2017",
+        "programa": "Crónica Cuatro",
+        "cadena": "Cuatro",
+        "trabajo": {
+          "es": "Reportero",
+          "en": "Reporter",
+          "fr": "Reporter"
+        }
+      },
+      {
+        "desde": "2016",
+        "hasta": "2016",
+        "programa": "Entra en ConvénZeme",
+        "cadena": "BeMad",
+        "trabajo": {
+          "es": "Presentador",
+          "en": "Presenter",
+          "fr": "Présentateur"
+        }
+      },
+      {
+        "desde": "2015",
+        "hasta": "2016",
+        "programa": "Trencadís",
+        "cadena": "8tv",
+        "trabajo": {
+          "es": "Reportero y redactor",
+          "en": "Reporter and writer",
+          "fr": "Reporter et rédacteur"
+        }
+      },
+      {
+        "desde": "2015",
+        "hasta": "2015",
+        "programa": "Connexió Barcelona",
+        "cadena": "betevé",
+        "trabajo": {
+          "es": "Reportero de directos",
+          "en": "Live reporter",
+          "fr": "Reporter pour les directs"
+        }
+      },
+      {
+        "desde": "2014",
+        "hasta": "2015",
+        "programa": "BTV Notícies",
+        "cadena": "betevé",
+        "trabajo": {
+          "es": "Redacción, cámara y montaje",
+          "en": "Writing, camera and editing",
+          "fr": "Rédaction, caméra et montage"
+        }
+      },
+      {
+        "desde": "2013",
+        "hasta": "2014",
+        "programa": "Ho tenim clar",
+        "cadena": "Cerdanyola Ràdio",
+        "trabajo": {
+          "es": "Director y presentador",
+          "en": "Director and presenter",
+          "fr": "Responsable et présentateur"
+        }
+      }
+    ],
+    "idiomas": [
+      {
+        "nombre": {
+          "es": "Español y catalán",
+          "en": "Spanish and Catalan",
+          "fr": "Espagnol et catalan"
+        },
+        "nivel": {
+          "es": "lenguas maternas",
+          "en": "native",
+          "fr": "langues maternelles"
+        }
+      },
+      {
+        "nombre": {
+          "es": "Francés",
+          "en": "French",
+          "fr": "Français"
+        },
+        "nivel": {
+          "es": "profesional",
+          "en": "professional",
+          "fr": "professionnel"
+        }
+      },
+      {
+        "nombre": {
+          "es": "Inglés",
+          "en": "English",
+          "fr": "Anglais"
+        },
+        "nivel": {
+          "es": "profesional, C1 (IELTS 7)",
+          "en": "professional, C1 (IELTS 7)",
+          "fr": "professionnel, C1 (IELTS 7)"
+        }
+      },
+      {
+        "nombre": {
+          "es": "Alemán",
+          "en": "German",
+          "fr": "Allemand"
+        },
+        "nivel": {
+          "es": "básico",
+          "en": "basic",
+          "fr": "notions"
+        }
+      }
+    ],
+    "formacion": [
+      {
+        "nombre": {
+          "es": "Comunicación Audiovisual",
+          "en": "Audiovisual Communication",
+          "fr": "Communication audiovisuelle"
+        },
+        "detalle": {
+          "es": "Universitat Autònoma de Barcelona, 2015",
+          "en": "Universitat Autònoma de Barcelona, 2015",
+          "fr": "Universitat Autònoma de Barcelona, 2015"
+        }
+      },
+      {
+        "nombre": {
+          "es": "Máster en Seguridad",
+          "en": "Master’s in Security",
+          "fr": "Master en sécurité"
+        },
+        "detalle": {
+          "es": "UNED, desde 2021",
+          "en": "UNED, since 2021",
+          "fr": "UNED, depuis 2021"
+        }
+      }
+    ],
+    "nota": {
+      "es": "",
+      "en": "Telecinco and Cuatro are national channels owned by Mediaset España. betevé is Barcelona’s local channel; 8tv, a private Catalan one.",
+      "fr": "Telecinco et Cuatro sont deux chaînes nationales du groupe Mediaset España. betevé est la chaîne locale de Barcelone ; 8tv, une chaîne privée catalane."
+    }
+  },
+  "clases": {
+    "titulo": {
+      "es": "Clases de español",
+      "en": "Spanish lessons",
+      "fr": "Cours d’espagnol"
+    },
+    "texto": {
+      "es": "Soy de Barcelona y mi oficio consiste en que se me entienda. Doy clases de español a francófonos y angloparlantes.",
+      "en": "I am from Barcelona, and being understood is my job. I teach Spanish to English and French speakers.",
+      "fr": "Je viens de Barcelone et mon métier consiste à me faire comprendre. Je donne des cours d’espagnol aux francophones et aux anglophones."
+    },
+    "detalle": {
+      "es": "Conversación, pronunciación o preparación de un viaje, un examen o una entrevista: cuéntame qué necesitas y lo adaptamos.",
+      "en": "Conversation, pronunciation, or getting ready for a trip, an exam or an interview: tell me what you need and we will build the lessons around it.",
+      "fr": "Conversation, prononciation ou préparation d’un voyage, d’un examen ou d’un entretien : dites-moi ce qu’il vous faut et on s’adapte."
+    },
+    "boton": {
+      "es": "Preguntar por las clases",
+      "en": "Ask about lessons",
+      "fr": "Me parler des cours"
+    },
+    "asunto": {
+      "es": "Clases de español",
+      "en": "Spanish lessons",
+      "fr": "Cours d’espagnol"
+    },
+    "palabrasTitulo": {
+      "es": "Cuatro palabras de mi oficio",
+      "en": "Four words from my job",
+      "fr": "Quatre mots de mon métier"
+    },
+    "palabras": [
+      {
+        "es": "directo",
+        "en": "live broadcast",
+        "fr": "direct"
+      },
+      {
+        "es": "escaleta",
+        "en": "running order",
+        "fr": "conducteur"
+      },
+      {
+        "es": "rótulo",
+        "en": "lower third",
+        "fr": "bandeau, synthé"
+      },
+      {
+        "es": "madrugón",
+        "en": "very early start",
+        "fr": "lever aux aurores"
+      }
+    ]
+  },
+  "contacto": {
+    "titulo": {
+      "es": "Escríbeme",
+      "en": "Write to me",
+      "fr": "Écrivez-moi"
+    },
+    "texto": {
+      "es": "Para un directo, un reportaje, una colaboración o una clase. En español, catalán, francés o inglés.",
+      "en": "For a live link, a report, a collaboration or a lesson. In English, French, Spanish or Catalan.",
+      "fr": "Pour un direct, un reportage, une collaboration ou un cours. En français, espagnol, catalan ou anglais."
+    },
+    "correo": {
+      "es": "Enviar un correo",
+      "en": "Send an email",
+      "fr": "Envoyer un e-mail"
+    },
+    "asunto": {
+      "es": "Colaboración",
+      "en": "Working together",
+      "fr": "Collaboration"
+    }
+  },
+  "pie": {
+    "es": "Las imágenes de los programas pertenecen a sus cadenas y productoras.",
+    "en": "Programme footage belongs to its channels and production companies.",
+    "fr": "Les images des émissions appartiennent à leurs chaînes et sociétés de production."
+  },
+  "buscadores": {
+    "titulo": {
+      "es": "Alejandro Rodríguez, periodista multimedia en Nantes",
+      "en": "Alejandro Rodríguez, multimedia journalist in Nantes",
+      "fr": "Alejandro Rodríguez, journaliste multimédia à Nantes"
+    },
+    "descripcion": {
+      "es": "Reportero de televisión con base en Nantes. Directos, reportajes y vídeo para redes, para medios de España y de Francia. En español, catalán, francés e inglés.",
+      "en": "TV reporter based in Nantes, France. Live reporting, field reports and social video for newsrooms in Spain and France. Works in Spanish, Catalan, French and English.",
+      "fr": "Reporter télé basé à Nantes. Directs, reportages et vidéos pour les réseaux sociaux, pour les médias français et espagnols. Travaille en français, espagnol, catalan et anglais."
+    }
+  }
+}

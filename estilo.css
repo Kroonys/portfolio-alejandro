@@ -2,7 +2,7 @@
 :root {
   --tinta: #140a0c;
   --papel: #fff;
-  --rojo: #cf102d;      /* el chubasquero de La Palma */
+  --rojo: #cf102d;      /* el chándal de 2002 */
   --azul: #1b2fc4;
   --sol: #ffc928;
   --gris: #62575a;
@@ -36,6 +36,7 @@ h2 { font: 800 clamp(3.25rem, 7.4vw, 7rem)/.86 var(--titular); text-wrap: balanc
 .boton:hover { background: #a80b22; }
 .boton.claro { background: #fff; color: var(--tinta); }
 .boton.claro:hover { background: var(--sol); }
+#empezar::before { content: ''; width: .68em; height: .8em; margin-right: .6em; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 
 /* ——— Portada */
 .portada { --foco: var(--sol); position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: min(100svh, 1040px); background: var(--tinta); color: #fff; overflow: hidden; }
@@ -70,6 +71,27 @@ h1 span + span { margin-left: -1px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+/* ——— Mi historia: el vídeo de los 8 años y, al lado, sus momentos */
+.historia { --foco: var(--sol); padding: var(--aire) var(--margen); background: var(--tinta); color: #fff; }
+.historia h2 { max-width: 13em; }
+.cinta { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 72px); align-items: start; margin-top: clamp(32px, 4vw, 60px); }
+.imagenes { display: grid; gap: clamp(16px, 2vw, 32px); }
+.historia .pantalla { aspect-ratio: 4 / 3; }
+.historia .pantalla:is(.instagram, .vertical, .foto) { aspect-ratio: auto; }
+.otras { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0 clamp(16px, 2vw, 32px); align-items: start; }
+.otras .aviso { display: none; }
+.otras .mando { bottom: 0; }
+.otras .orden { font-size: 1.25rem; }
+.otras figcaption { display: flex; align-items: baseline; gap: .7rem; padding: .7rem 0 1.4rem; line-height: 1.3; }
+.otras b { flex: none; font: 800 2.5rem/1 var(--titular); color: var(--sol); }
+.entrada, .final { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.4; text-wrap: pretty; }
+.momentos { margin: clamp(1.5rem, 2.4vw, 2.25rem) 0; }
+.momentos li { display: grid; grid-template-columns: 4.4rem minmax(0, 1fr); padding: 1.05rem 0 1.2rem; border-top: 1px solid #574c4f; }
+.momentos b { font: 800 2rem/1.05 var(--titular); color: var(--sol); font-variant-numeric: tabular-nums; }
+.cita { font: 700 clamp(1.5rem, 2vw, 1.875rem)/1.12 var(--condensada); text-wrap: pretty; }
+.cita + p { margin-top: .45rem; color: #d9d2d3; }
+.final { padding-top: 1.2rem; border-top: 1px solid #574c4f; }
+
 /* ——— Vídeos */
 .videos { padding: var(--aire) var(--margen); }
 .cabeza { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-bottom: clamp(28px, 3.4vw, 52px); }
@@ -79,6 +101,8 @@ h1 span + span { margin-left: -1px; }
 @media (min-width: 1021px) { .monitor { position: sticky; top: 12px; } }
 .pantalla { position: relative; aspect-ratio: 16 / 9; background: var(--tinta) center / cover no-repeat; overflow: hidden; scroll-margin-top: 12px; }
 .pantalla > img, .abrir img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.pantalla.foto { aspect-ratio: auto; }
+.pantalla.foto > img { height: auto; }
 .abrir { --foco: var(--sol); position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
 .abrir:focus-visible { outline-offset: -6px; }
 .mando { position: absolute; left: 0; bottom: clamp(0px, 2vw - 10px, 24px); max-width: 96%; display: grid; justify-items: start; }
@@ -152,20 +176,6 @@ aside ul { margin: .7rem 0 2.2rem; display: grid; align-content: start; gap: .55
 aside li strong { display: block; line-height: 1.3; }
 .nota { font-size: 1rem; color: var(--gris); }
 
-/* ——— Infancia: crece de izquierda a derecha, con la misma línea de suelo */
-.infancia { --foco: var(--sol); padding: var(--aire) var(--margen); background: var(--tinta); color: #fff; }
-.infancia > p { max-width: 33em; margin-top: 1.2rem; font-size: 1.25rem; line-height: 1.4; }
-.crecer { display: grid; grid-template-columns: .82fr 1fr 1.06fr; align-items: end; gap: clamp(14px, 2vw, 32px); margin-top: clamp(32px, 4vw, 60px); }
-.crecer:not(:has(> :nth-child(3):last-child)) { align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
-.crecer .pantalla { aspect-ratio: 4 / 3; }
-.crecer > :nth-child(3):last-child .pantalla { aspect-ratio: 3 / 4; }
-.crecer .pantalla.instagram { aspect-ratio: auto; }
-.crecer .aviso { display: none; }
-.crecer .mando { bottom: 0; }
-.crecer .orden { font-size: 1.25rem; }
-.crecer figcaption { display: flex; align-items: baseline; gap: .7rem; padding-top: .7rem; line-height: 1.3; }
-.crecer b { flex: none; font: 800 2.5rem/1 var(--titular); color: var(--sol); }
-
 /* ——— Clases */
 .clases { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px clamp(32px, 6vw, 110px); align-items: end; padding: var(--aire) var(--margen); background: var(--sol); }
 .clases > div:first-child p { max-width: 30em; margin-top: 1.2rem; font-size: 1.25rem; line-height: 1.42; }
@@ -189,6 +199,11 @@ aside li strong { display: block; line-height: 1.3; }
 /* ——— Pantallas medianas y pequeñas */
 @media (max-width: 1020px) {
   .control, .carrera { grid-template-columns: minmax(0, 1fr); }
+  .cinta { display: flex; flex-direction: column; align-items: stretch; }
+  .imagenes, .relato { display: contents; }
+  .entrada { order: -1; }
+  .momentos { margin: 0; }
+  .otras { order: 1; }
   aside { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
   aside h3:nth-of-type(1), aside ul:nth-of-type(1) { grid-column: 1; }
   aside h3:nth-of-type(2), aside ul:nth-of-type(2) { grid-column: 2; }
@@ -208,6 +223,7 @@ aside li strong { display: block; line-height: 1.3; }
   h1 span { padding-left: var(--margen); }
   h1 span + span { margin: -1px 0 0; padding-top: 0; }
   .linea { width: 100%; }
+  .linea .boton { padding: 0 1rem; }
   .cabeza { display: grid; }
   .escaleta button { grid-template-columns: 104px minmax(0, 1fr) auto; gap: 12px; }
   .escaleta img, .sin-imagen { width: 104px; }
@@ -224,7 +240,7 @@ aside li strong { display: block; line-height: 1.3; }
   .fotos { display: flex; align-items: end; overflow-x: auto; scroll-snap-type: x proximity; background: none; }
   .fila { display: contents; }
   .fotos figure { flex: none; width: 86vw; height: auto; aspect-ratio: max(var(--r), .8); scroll-snap-align: start; }
-  .crecer { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .historia #primer { margin-inline: calc(-1 * var(--margen)); }
   thead { display: none; }
   tbody tr { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); padding: 13px 0 14px; }
   tbody td, tbody th { padding: 0; }

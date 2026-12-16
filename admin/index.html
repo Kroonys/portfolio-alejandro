@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#140a0c">
+<title>Admin de la web</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23140a0c'/%3E%3Cpath d='M16 6l7 20h-4.400l-1.300-4.200h-4.600L11.400 26H7z' fill='%23ffc928'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=sofia-sans:400,700|sofia-sans-condensed:600,700|sofia-sans-extra-condensed:800&amp;display=swap">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<form id="acceso">
+  <p class="oficio">Admin</p>
+  <h1>Cambia tu web</h1>
+  <div class="entrar">
+    <p>Cambia los textos, los vídeos y las fotos, mira cómo queda y publícalo.</p>
+    <input class="oculto" type="text" autocomplete="username" value="Web de Alejandro" tabindex="-1" aria-hidden="true" readonly>
+    <div class="campo"><label for="clave">Clave de acceso</label><input id="clave" type="password" autocomplete="current-password" spellcheck="false"></div>
+    <label class="casilla"><input id="recordar" type="checkbox" checked> Recordarla en este dispositivo</label>
+    <p id="fallo" class="fallo" role="alert" hidden></p>
+    <p class="fila"><button type="submit" id="entrar" class="principal">Entrar</button> <button type="button" id="probar">Probar sin clave</button></p>
+    <p class="nota">Sin clave puedes cambiarlo todo para ver cómo queda. Para publicar, hace falta la clave.</p>
+  </div>
+</form>
+
+<div id="admin" hidden>
+  <header>
+    <div class="idiomas" role="group" aria-label="Idioma de los textos que cambias">
+      <button type="button" data-idioma="es">Español</button><button type="button" data-idioma="en">English</button><button type="button" data-idioma="fr">Français</button>
+    </div>
+    <p id="estado" role="status"></p>
+    <button type="button" id="remedio" hidden></button>
+    <button type="button" id="alternar">Ver cómo queda</button>
+    <a id="ver" target="web">Abrir la web</a>
+    <button type="button" id="salir" class="enlace">Salir</button>
+    <button type="button" id="publicar" class="principal" disabled>Publicar</button>
+  </header>
+  <main id="panel"></main>
+  <aside id="vista" aria-label="Vista previa">
+    <p class="tamanos">
+      <span>Haz clic en la web para cambiar lo que ves.</span>
+      <button type="button" data-ancho="1280" aria-pressed="true">Ordenador</button><button type="button" data-ancho="390" aria-pressed="false">Móvil</button>
+    </p>
+    <div id="marco"><iframe title="Vista previa de la web" tabindex="-1"></iframe><iframe title="Vista previa de la web" tabindex="-1"></iframe></div>
+  </aside>
+</div>
+
+<noscript><p class="fallo">El admin necesita JavaScript.</p></noscript>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
