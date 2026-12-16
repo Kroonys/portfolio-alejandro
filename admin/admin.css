@@ -54,7 +54,8 @@ header :focus-visible { outline-color: var(--sol); }
 #alternar { display: none; }
 
 #panel { overflow-y: auto; overscroll-behavior: contain; border-right: 1px solid var(--linea); }
-.guia { padding: 16px 20px; background: var(--sol); }
+.guia { padding: 16px 20px 18px; background: var(--sol); }
+.guia h1 { padding: 0 0 .12em; background: none; font-size: 2.75rem; line-height: 1; }
 summary { cursor: pointer; }
 .seccion { border-bottom: 1px solid var(--linea); }
 .seccion > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px 13px; list-style: none; }

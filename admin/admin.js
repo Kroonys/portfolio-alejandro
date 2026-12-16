@@ -624,7 +624,9 @@ const ANCLAS = { historia: '#historia', videos: '#videos', fotos: '#fotos', serv
 function pintar() {
   const alto = $('panel').scrollTop;
   $('panel').replaceChildren(
-    el('p', { class: 'guia' }, 'Cambia lo que quieras, mira cómo queda y pulsa «Publicar».'),
+    el('div', { class: 'guia' }, el('h1', {}, 'Admin de la web'), el('p', {}, repo
+      ? 'Cambia lo que quieras, mira cómo queda y pulsa «Publicar».'
+      : 'Estás probando sin clave: cambia lo que quieras y mira cómo queda. No se publica nada.')),
     ...Object.entries(SECCIONES).map(([id, [nombre, campos]]) => {
       const s = el('details', { class: 'seccion', id: `seccion-${id}`, name: 'seccion', open: id === abierta, ontoggle: () => {
         if (s.open) abierta = id;
