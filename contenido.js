@@ -11,7 +11,7 @@ window.CONTENIDO = {
   ],
   "historia": {
     "titulo": {
-      "es": "Mi crónica sobre las plantas en 2002",
+      "es": "En 2002, una de mis primeras crónicas",
       "en": "My report on the balcony plants, 2002",
       "fr": "Ma chronique sur les plantes du balcon, 2002"
     },
@@ -220,7 +220,7 @@ window.CONTENIDO = {
   "infancia": [
     {
       "titulo": {
-        "es": "El tiempo, a los 6 años",
+        "es": "A los 6 años, en mi balcón",
         "en": "The weather, aged 6",
         "fr": "La météo, à 6 ans"
       },
@@ -231,7 +231,7 @@ window.CONTENIDO = {
     },
     {
       "titulo": {
-        "es": "Con el micro de La mirada crítica",
+        "es": "Hoy en la TV nacional",
         "en": "With the La mirada crítica microphone",
         "fr": "Avec le micro de La mirada crítica"
       },
