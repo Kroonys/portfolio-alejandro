@@ -188,7 +188,7 @@
       "fr": "De la radio locale à Telecinco"
     },
     "intro": {
-      "es": "Soy de Barcelona y actualmente vivo en Nantes. Empecé en la radio de Cerdanyola y en la televisión local de Barcelona, y llevo más de diez años contando la actualidad desde la calle: los atentados de Barcelona, la erupción del volcán de La Palma, la DANA de Valencia e infinidad de coberturas internacionales.",
+      "es": "Soy de Barcelona y actualmente vivo en Francia. Empecé en la radio de Cerdanyola y en la televisión local de Barcelona. Hoy llevo más de 11 años contando la actualidad sobre el terreno: los atentados de Barcelona, la erupción del volcán de La Palma, la DANA de Valencia e infinidad de coberturas internacionales.",
       "en": "I am from Barcelona and live in Nantes. I started out on Cerdanyola’s local radio and Barcelona’s local television, and have spent more than ten years reporting from the street: the La Palma eruption, the Valencia floods, the protests in Sant Jaume square, the fishermen of northern Peru.",
       "fr": "Je viens de Barcelone et je vis à Nantes. J’ai débuté à la radio de Cerdanyola et à la télévision locale de Barcelone, et je raconte depuis plus de dix ans l’actualité depuis la rue : l’éruption de La Palma, les inondations de Valence, les manifestations de la place Sant Jaume ou les pêcheurs du nord du Pérou."
     },
@@ -199,7 +199,7 @@
         "programa": "El Programa de AR",
         "cadena": "Telecinco",
         "trabajo": {
-          "es": "Reportero de investigación",
+          "es": "Reportero y colaborador",
           "en": "Investigative reporter",
           "fr": "Reporter d’investigation"
         }
@@ -232,7 +232,7 @@
         "programa": "En el punto de mira",
         "cadena": "Cuatro",
         "trabajo": {
-          "es": "Reportero",
+          "es": "Reportero de investigación",
           "en": "Reporter",
           "fr": "Reporter"
         }
@@ -243,7 +243,7 @@
         "programa": "Informativos Telecinco, Noticias Cuatro",
         "cadena": "Mediaset España",
         "trabajo": {
-          "es": "Redactor para Cataluña",
+          "es": "Redactor en Cataluña",
           "en": "News writer, Catalonia",
           "fr": "Rédacteur pour la Catalogne"
         }
@@ -298,7 +298,7 @@
         "programa": "BTV Notícies",
         "cadena": "betevé",
         "trabajo": {
-          "es": "Redacción, cámara y montaje",
+          "es": "Redactor, cámara y montador",
           "en": "Writing, camera and editing",
           "fr": "Rédaction, caméra et montage"
         }
@@ -347,7 +347,7 @@
           "fr": "Anglais"
         },
         "nivel": {
-          "es": "profesional, C1 (IELTS 7)",
+          "es": "profesional, C1",
           "en": "professional, C1 (IELTS 7)",
           "fr": "professionnel, C1 (IELTS 7)"
         }
