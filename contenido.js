@@ -281,7 +281,7 @@ window.CONTENIDO = {
       },
       "ano": "2026",
       "imagen": "fotos/retrato.jpg",
-      "enlace": "https://www.instagram.com/p/Db_cqfcoYwU/",
+      "enlace": "https://youtu.be/cGPjm4ok5HE?feature=shared",
       "archivo": ""
     }
   ]
