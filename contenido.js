@@ -184,6 +184,28 @@ window.CONTENIDO = {
   ],
   "fotos": [
     {
+      "imagen": "fotos/5344bc8d-ad76-491c-92f9-9bf0ae9130de2026-mxugj3kn.jpg",
+      "ancho": 1500,
+      "alto": 2000,
+      "pie": {
+        "es": "El Programa de AR, 2026",
+        "en": "",
+        "fr": ""
+      },
+      "credito": ""
+    },
+    {
+      "imagen": "fotos/plato.jpg",
+      "ancho": 886,
+      "alto": 1226,
+      "pie": {
+        "es": "El Programa de AR, 2025",
+        "en": "On the set of El Programa de AR, 2025",
+        "fr": "Plateau d’El Programa de AR, 2025"
+      },
+      "credito": ""
+    },
+    {
       "imagen": "fotos/valencia.jpg",
       "ancho": 980,
       "alto": 1226,
@@ -199,20 +221,9 @@ window.CONTENIDO = {
       "ancho": 980,
       "alto": 1226,
       "pie": {
-        "es": "En el plató de TardeAR, 2024",
+        "es": "TardeAR, 2024",
         "en": "On the set of TardeAR, 2024",
         "fr": "Plateau de TardeAR, 2024"
-      },
-      "credito": ""
-    },
-    {
-      "imagen": "fotos/plato.jpg",
-      "ancho": 886,
-      "alto": 1226,
-      "pie": {
-        "es": "El Programa de AR, 2025",
-        "en": "On the set of El Programa de AR, 2025",
-        "fr": "Plateau d’El Programa de AR, 2025"
       },
       "credito": ""
     }

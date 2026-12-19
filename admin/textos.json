@@ -9,12 +9,12 @@
       "fr": "Alejandro Rodríguez"
     },
     "oficio": {
-      "es": "Periodista multimedia",
+      "es": "Periodista freelance multimedia",
       "en": "Multimedia journalist",
       "fr": "Journaliste multimédia"
     },
     "linea": {
-      "es": "Televisión, medios digitales y redes sociales. Apasionado por la comunicación desde que aprendí a hablar.",
+      "es": "Televisión, radio, medios digitales y redes sociales. Apasionado por la comunicación desde que aprendí a hablar.",
       "en": "Television, digital media and social. I work for newsrooms in Spain and France, from Nantes.",
       "fr": "Télévision, médias numériques et réseaux sociaux. Je travaille pour la France et l’Espagne, depuis Nantes."
     },
@@ -188,7 +188,7 @@
       "fr": "De la radio locale à Telecinco"
     },
     "intro": {
-      "es": "Soy de Barcelona y actualmente vivo en Francia. Empecé en la radio de Cerdanyola y en la televisión local de Barcelona. Hoy llevo más de 11 años contando la actualidad sobre el terreno: los atentados de Barcelona, la erupción del volcán de La Palma, la DANA de Valencia e infinidad de coberturas internacionales.",
+      "es": "Empecé en Cerdanyola Radio y en la televisión local de Barcelona. Hoy llevo más de 11 años contando la actualidad sobre el terreno, desde España y en el extranjero: los atentados de Barcelona, la erupción del volcán de La Palma, la DANA de Valencia, la crisis migratoria de Ceuta e infinidad de coberturas internacionales.",
       "en": "I am from Barcelona and live in Nantes. I started out on Cerdanyola’s local radio and Barcelona’s local television, and have spent more than ten years reporting from the street: the La Palma eruption, the Valencia floods, the protests in Sant Jaume square, the fishermen of northern Peru.",
       "fr": "Je viens de Barcelone et je vis à Nantes. J’ai débuté à la radio de Cerdanyola et à la télévision locale de Barcelone, et je raconte depuis plus de dix ans l’actualité depuis la rue : l’éruption de La Palma, les inondations de Valence, les manifestations de la place Sant Jaume ou les pêcheurs du nord du Pérou."
     },
@@ -330,18 +330,6 @@
       },
       {
         "nombre": {
-          "es": "Francés",
-          "en": "French",
-          "fr": "Français"
-        },
-        "nivel": {
-          "es": "profesional",
-          "en": "professional",
-          "fr": "professionnel"
-        }
-      },
-      {
-        "nombre": {
           "es": "Inglés",
           "en": "English",
           "fr": "Anglais"
@@ -354,12 +342,24 @@
       },
       {
         "nombre": {
+          "es": "Francés",
+          "en": "French",
+          "fr": "Français"
+        },
+        "nivel": {
+          "es": "profesional, B2",
+          "en": "professional",
+          "fr": "professionnel"
+        }
+      },
+      {
+        "nombre": {
           "es": "Alemán",
           "en": "German",
           "fr": "Allemand"
         },
         "nivel": {
-          "es": "básico",
+          "es": "básico, A2",
           "en": "basic",
           "fr": "notions"
         }
@@ -399,27 +399,27 @@
   },
   "clases": {
     "titulo": {
-      "es": "Clases de español",
+      "es": "Te enseño a comunicar",
       "en": "Spanish lessons",
       "fr": "Cours d’espagnol"
     },
     "texto": {
-      "es": "Soy de Barcelona y mi oficio consiste en que se me entienda. Doy clases de español a francófonos y angloparlantes.",
+      "es": "Mi oficio consiste en que se me entienda creando una conexión. Imparto clases de oratoria y comunicación verbal y no verbal.",
       "en": "I am from Barcelona, and being understood is my job. I teach Spanish to English and French speakers.",
       "fr": "Je viens de Barcelone et mon métier consiste à me faire comprendre. Je donne des cours d’espagnol aux francophones et aux anglophones."
     },
     "detalle": {
-      "es": "Conversación, pronunciación o preparación de un viaje, un examen o una entrevista: cuéntame qué necesitas y lo adaptamos.",
+      "es": "Te ayudo a expresarte con claridad y naturalidad. ¿Objetivo? Transmitir credibilidad, generar impacto y conectar con el público.",
       "en": "Conversation, pronunciation, or getting ready for a trip, an exam or an interview: tell me what you need and we will build the lessons around it.",
       "fr": "Conversation, prononciation ou préparation d’un voyage, d’un examen ou d’un entretien : dites-moi ce qu’il vous faut et on s’adapte."
     },
     "boton": {
-      "es": "Preguntar por las clases",
+      "es": "Pregunta por las clases",
       "en": "Ask about lessons",
       "fr": "Me parler des cours"
     },
     "asunto": {
-      "es": "Clases de español",
+      "es": "Curso de comunicación con Alejandro Rodríguez",
       "en": "Spanish lessons",
       "fr": "Cours d’espagnol"
     },
@@ -435,25 +435,25 @@
         "fr": "direct"
       },
       {
-        "es": "escaleta",
-        "en": "running order",
-        "fr": "conducteur"
+        "es": "emoción",
+        "en": "emotion",
+        "fr": "émotion"
       },
       {
-        "es": "rótulo",
-        "en": "lower third",
-        "fr": "bandeau, synthé"
+        "es": "credibilidad",
+        "en": "credibility",
+        "fr": "crédibilité"
       },
       {
-        "es": "madrugón",
-        "en": "very early start",
-        "fr": "lever aux aurores"
+        "es": "naturalidad",
+        "en": "naturalness",
+        "fr": "naturel"
       }
     ]
   },
   "contacto": {
     "titulo": {
-      "es": "Escríbeme",
+      "es": "¿Hablamos?",
       "en": "Write to me",
       "fr": "Écrivez-moi"
     },
@@ -463,12 +463,12 @@
       "fr": "Pour un direct, un reportage, une collaboration ou un cours. En français, espagnol, catalan ou anglais."
     },
     "correo": {
-      "es": "Enviar un correo",
+      "es": "Envíame un correo",
       "en": "Send an email",
       "fr": "Envoyer un e-mail"
     },
     "asunto": {
-      "es": "Colaboración",
+      "es": "Colaboración con Alejandro Rodríguez",
       "en": "Working together",
       "fr": "Collaboration"
     }
@@ -480,12 +480,12 @@
   },
   "buscadores": {
     "titulo": {
-      "es": "Alejandro Rodríguez, periodista multimedia en Nantes",
+      "es": "Alejandro Rodríguez, periodista audiovisual trilingüe",
       "en": "Alejandro Rodríguez, multimedia journalist in Nantes",
       "fr": "Alejandro Rodríguez, journaliste multimédia à Nantes"
     },
     "descripcion": {
-      "es": "Reportero de televisión con base en Nantes. Directos, reportajes y vídeo para redes, para medios de España y de Francia. En español, catalán, francés e inglés.",
+      "es": "Reportero audiovisual. Directos, reportajes y vídeo para redes, para medios de España y del extranjero. En español, inglés, francés y catalán.",
       "en": "TV reporter based in Nantes, France. Live reporting, field reports and social video for newsrooms in Spain and France. Works in Spanish, Catalan, French and English.",
       "fr": "Reporter télé basé à Nantes. Directs, reportages et vidéos pour les réseaux sociaux, pour les médias français et espagnols. Travaille en français, espagnol, catalan et anglais."
     }
