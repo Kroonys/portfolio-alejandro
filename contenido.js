@@ -165,7 +165,7 @@ window.CONTENIDO = {
         "fr": "La face cachée du faux calamar"
       },
       "texto": {
-        "es": "Reportajes de investigación en Perú sobre el falso calamar que se come en España y los pescadores que lo capturan.",
+        "es": "Reportaje de investigación en Perú sobre el falso calamar que se come en España y los pescadores que lo capturan.",
         "en": "Two reports from Peru on the squid sold as calamari in Spain, and on the fishermen who catch it.",
         "fr": "Deux reportages au Pérou sur l’encornet vendu comme calamar en Espagne, et sur les pêcheurs qui le capturent."
       },
@@ -178,7 +178,7 @@ window.CONTENIDO = {
       "programa": "TardeAR",
       "duracion": "6:52",
       "imagen": "fotos/peru.jpg",
-      "enlace": "https://www.instagram.com/reel/C5XwxPdtC3h/",
+      "enlace": "https://youtu.be/fxP3iPmKsJk?is=v4N8_DaX04_XV-7_",
       "archivo": ""
     }
   ],
