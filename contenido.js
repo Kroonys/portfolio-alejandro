@@ -4,25 +4,94 @@ window.CONTENIDO = {
   "linkedin": "https://www.linkedin.com/in/alejandrogueztv/",
   "instagram": "https://www.instagram.com/alejandrogueztv/",
   "legal": "",
-  "portada": "fotos/cronica-2002.jpg",
+  "portada": "fotos/afc99858-7039-459b-8eb8-f5c91cf373f5-mxubk7w6.jpg",
   "encuadre": [
-    46,
-    38
+    50,
+    25
   ],
   "historia": {
     "titulo": {
-      "es": "Mi crónica sobre las plantas del balcón, 2002",
+      "es": "Mi crónica sobre las plantas en 2002",
       "en": "My report on the balcony plants, 2002",
       "fr": "Ma chronique sur les plantes du balcon, 2002"
     },
-    "imagen": "fotos/nino-2002.jpg",
+    "imagen": "fotos/afc99858-7039-459b-8eb8-f5c91cf373f5-mxubswff.jpg",
     "enlace": "https://www.instagram.com/reel/C5wOlfESTN7/",
     "archivo": ""
   },
   "videos": [
     {
       "titulo": {
-        "es": "Picanya, tras la DANA",
+        "es": "Daniel Sancho: las exclusivas del caso",
+        "en": "",
+        "fr": ""
+      },
+      "texto": {
+        "es": "Apodado como “el reportero de las exclusivas del Caso Sancho”, este es uno de los programas del caso más mediático de los últimos años.",
+        "en": "",
+        "fr": ""
+      },
+      "lugar": {
+        "es": "Madrid, España",
+        "en": "",
+        "fr": ""
+      },
+      "ano": "2025",
+      "programa": "TardeAR",
+      "duracion": "",
+      "imagen": "fotos/img-0121-mxuctx7h.jpg",
+      "enlace": "https://youtu.be/XKptaUV_WvQ?is=6bf0cMCfDx0PEMkb",
+      "archivo": ""
+    },
+    {
+      "titulo": {
+        "es": "Hungría: un cerdo-oveja único en el mundo",
+        "en": "",
+        "fr": ""
+      },
+      "texto": {
+        "es": "Reportaje de investigación grabado en Hungría. Descubrimos cómo se cría el mangalica, un cerdo-oveja único en el mundo.",
+        "en": "",
+        "fr": ""
+      },
+      "lugar": {
+        "es": "Hungría",
+        "en": "",
+        "fr": ""
+      },
+      "ano": "2024",
+      "programa": "TardeAR",
+      "duracion": "",
+      "imagen": "fotos/img-0120-mxucpvei.jpg",
+      "enlace": "https://youtu.be/y11zhRT2KZk?is=a-KlfV7Nx8Je2ufu",
+      "archivo": ""
+    },
+    {
+      "titulo": {
+        "es": "Turquía: turismo de bisturí low cost",
+        "en": "",
+        "fr": ""
+      },
+      "texto": {
+        "es": "Reportaje de investigación grabado en Turquía. Varias españolas se someten a varias operaciones estéticas en un mismo día.",
+        "en": "",
+        "fr": ""
+      },
+      "lugar": {
+        "es": "Estambul, Turquía",
+        "en": "",
+        "fr": ""
+      },
+      "ano": "2024",
+      "programa": "TardeAR",
+      "duracion": "",
+      "imagen": "fotos/img-0119-mxuckkz0.jpg",
+      "enlace": "https://youtu.be/pwrhY2Z_wZs?is=I_udp_J1AUg5kFtP",
+      "archivo": ""
+    },
+    {
+      "titulo": {
+        "es": "El testimonio más viral de la DANA",
         "en": "Picanya after the floods",
         "fr": "Picanya après les inondations"
       },
@@ -45,12 +114,35 @@ window.CONTENIDO = {
     },
     {
       "titulo": {
-        "es": "La cara B de la pota",
+        "es": "México: dentro de la comunidad Menonita",
+        "en": "The Pope waves, live",
+        "fr": "Le pape salue en direct"
+      },
+      "texto": {
+        "es": "Reportaje de investigación grabado en México. Convivimos con una familia menonita, una de las comunidades más conservadoras y aisladas del mundo.",
+        "en": "Leo XIV drives past the Spanish parliament and waves to our camera.",
+        "fr": "Léon XIV passe devant le Congrès des députés et salue notre caméra."
+      },
+      "lugar": {
+        "es": "Zacatecas, México",
+        "en": "Madrid",
+        "fr": "Madrid"
+      },
+      "ano": "2024",
+      "programa": "TardeAR",
+      "duracion": "13:16",
+      "imagen": "fotos/img-0117-mxucfoex.jpg",
+      "enlace": "https://youtu.be/RNdSOO5ZzWI?is=yAA6MAzmXjwpzF0d",
+      "archivo": ""
+    },
+    {
+      "titulo": {
+        "es": "Perú: ¿comemos realmente calamar?",
         "en": "The hidden side of fake calamari",
         "fr": "La face cachée du faux calamar"
       },
       "texto": {
-        "es": "Dos reportajes en Perú sobre el falso calamar que se come en España y los pescadores que lo capturan.",
+        "es": "Reportajes de investigación en Perú sobre el falso calamar que se come en España y los pescadores que lo capturan.",
         "en": "Two reports from Peru on the squid sold as calamari in Spain, and on the fishermen who catch it.",
         "fr": "Deux reportages au Pérou sur l’encornet vendu comme calamar en Espagne, et sur les pêcheurs qui le capturent."
       },
@@ -64,75 +156,6 @@ window.CONTENIDO = {
       "duracion": "6:52",
       "imagen": "fotos/peru.jpg",
       "enlace": "https://www.instagram.com/reel/C5XwxPdtC3h/",
-      "archivo": ""
-    },
-    {
-      "titulo": {
-        "es": "El papa saluda en directo",
-        "en": "The Pope waves, live",
-        "fr": "Le pape salue en direct"
-      },
-      "texto": {
-        "es": "León XIV pasa ante el Congreso de los Diputados y saluda a nuestra cámara.",
-        "en": "Leo XIV drives past the Spanish parliament and waves to our camera.",
-        "fr": "Léon XIV passe devant le Congrès des députés et salue notre caméra."
-      },
-      "lugar": {
-        "es": "Madrid",
-        "en": "Madrid",
-        "fr": "Madrid"
-      },
-      "ano": "2026",
-      "programa": "El Programa de AR",
-      "duracion": "0:12",
-      "imagen": "fotos/papa.jpg",
-      "enlace": "https://www.instagram.com/reel/DZUjmWNNf5r/",
-      "archivo": ""
-    },
-    {
-      "titulo": {
-        "es": "Dúplex con Isabel Jiménez",
-        "en": "Live link with Isabel Jiménez",
-        "fr": "Duplex avec Isabel Jiménez"
-      },
-      "texto": {
-        "es": "Conexión en directo desde Barcelona, con la Torre Glòries al fondo.",
-        "en": "Live from Barcelona, with the Glòries Tower in the background.",
-        "fr": "En direct de Barcelone, la tour Glòries en arrière-plan."
-      },
-      "lugar": {
-        "es": "Barcelona",
-        "en": "Barcelona",
-        "fr": "Barcelone"
-      },
-      "ano": "2018",
-      "programa": "Informativos Telecinco",
-      "duracion": "0:47",
-      "imagen": "fotos/informativos.jpg",
-      "enlace": "https://www.instagram.com/reel/BnLjK98HOgp/",
-      "archivo": ""
-    },
-    {
-      "titulo": {
-        "es": "En el balcón de Sant Jaume",
-        "en": "On the Sant Jaume balcony",
-        "fr": "Au balcon de la place Sant Jaume"
-      },
-      "texto": {
-        "es": "Un directo visto desde el otro lado de la cámara, entre dos manifestaciones.",
-        "en": "A live broadcast seen from the other side of the camera, between two demonstrations.",
-        "fr": "Un direct vu de l’autre côté de la caméra, entre deux manifestations."
-      },
-      "lugar": {
-        "es": "Barcelona",
-        "en": "Barcelona",
-        "fr": "Barcelone"
-      },
-      "ano": "2018",
-      "programa": "Informativos Telecinco",
-      "duracion": "0:15",
-      "imagen": "fotos/sant-jaume.jpg",
-      "enlace": "https://www.instagram.com/reel/BpZXR3SnjUy/",
       "archivo": ""
     }
   ],
@@ -179,7 +202,7 @@ window.CONTENIDO = {
         "fr": "La météo, à 6 ans"
       },
       "ano": "2000",
-      "imagen": "fotos/nino-2000.jpg",
+      "imagen": "fotos/7162b057-4447-42ec-83fd-be8a29c3e5d5-mxuc0p70.jpg",
       "enlace": "https://www.instagram.com/reel/C53LD9CSwXJ/",
       "archivo": ""
     },
@@ -191,7 +214,7 @@ window.CONTENIDO = {
       },
       "ano": "2026",
       "imagen": "fotos/retrato.jpg",
-      "enlace": "",
+      "enlace": "https://www.instagram.com/p/Db_cqfcoYwU/",
       "archivo": ""
     }
   ]

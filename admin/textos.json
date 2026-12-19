@@ -4,9 +4,9 @@
   "ocultas": [],
   "portada": {
     "alt": {
-      "es": "Alejandro Rodríguez a los 8 años, con chándal rojo y blanco y un micrófono en la mano, en un vídeo doméstico del 31 de marzo de 2002",
-      "en": "Alejandro Rodríguez at the age of 8, in a red and white tracksuit, speaking into a microphone in a home video dated 31 March 2002",
-      "fr": "Alejandro Rodríguez à 8 ans, en survêtement rouge et blanc, un micro à la main, dans une vidéo familiale du 31 mars 2002"
+      "es": "Alejandro Rodríguez",
+      "en": "Alejandro Rodríguez",
+      "fr": "Alejandro Rodríguez"
     },
     "oficio": {
       "es": "Periodista multimedia",
@@ -14,12 +14,12 @@
       "fr": "Journaliste multimédia"
     },
     "linea": {
-      "es": "Televisión, medios digitales y redes sociales. Trabajo para España y para Francia, desde Nantes.",
+      "es": "Televisión, medios digitales y redes sociales. Apasionado por la comunicación desde que aprendí a hablar.",
       "en": "Television, digital media and social. I work for newsrooms in Spain and France, from Nantes.",
       "fr": "Télévision, médias numériques et réseaux sociaux. Je travaille pour la France et l’Espagne, depuis Nantes."
     },
     "ver": {
-      "es": "Mi crónica a los 8 años",
+      "es": "Mi crónica a los 6 años",
       "en": "My report, aged 8",
       "fr": "Ma chronique à 8 ans"
     },
@@ -29,7 +29,7 @@
       "fr": "Me contacter"
     },
     "faldon": {
-      "es": "He trabajado en",
+      "es": "Me has visto en",
       "en": "I have worked for",
       "fr": "J’ai travaillé pour"
     },
@@ -41,7 +41,7 @@
       "Informativos Telecinco",
       "Noticias Cuatro",
       "8tv",
-      "betevé"
+      "Betevé"
     ]
   },
   "historia": {
@@ -51,7 +51,7 @@
       "fr": "« Papa, tu peux me filmer comme si je faisais un truc à la télé ? »"
     },
     "intro": {
-      "es": "31 de marzo de 2002. Tengo 8 años, un micrófono y un tema: las plantas del balcón de casa. Mi padre, cámara en mano, dice que sí. Sale una crónica de un minuto en la que ya está todo mi oficio.",
+      "es": "31 de marzo de 2002. Tengo 8 años, un micrófono y un tema: las plantas del balcón de casa. Mi padre, cámara en mano, graba una de mis primeras crónicas de niño.",
       "en": "31 March 2002. I am 8, and I have a microphone and a story: the plants on our balcony. My father, camcorder in hand, says yes. The result is a one-minute report with my whole job already in it.",
       "fr": "31 mars 2002. J’ai 8 ans, un micro et un sujet : les plantes du balcon. Mon père, caméscope en main, dit oui. Il en sort une chronique d’une minute où tout mon métier est déjà là."
     },
@@ -97,7 +97,7 @@
       }
     ],
     "final": {
-      "es": "Hoy las historias son otras, pero el guion es el mismo: situar, explicar por qué y volver mañana.",
+      "es": "No hay dos historias iguales, pero todas merecen ser contadas con la misma pasión.",
       "en": "The stories are different now, but the script is the same: set the scene, explain why, come back tomorrow.",
       "fr": "Les histoires ont changé, pas le déroulé : situer, expliquer pourquoi et revenir demain."
     }
