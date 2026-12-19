@@ -22,6 +22,52 @@ window.CONTENIDO = {
   "videos": [
     {
       "titulo": {
+        "es": "Ceuta: crisis migratoria en España",
+        "en": "",
+        "fr": ""
+      },
+      "texto": {
+        "es": "Una de las conexiones en directo sobre el terreno en Ceuta para explicar la mayor crisis migratoria de España.",
+        "en": "",
+        "fr": ""
+      },
+      "lugar": {
+        "es": "Ceuta, España",
+        "en": "",
+        "fr": ""
+      },
+      "ano": "2026",
+      "programa": "El Programa de AR",
+      "duracion": "",
+      "imagen": "fotos/img-6224-mxudftcn.jpg",
+      "enlace": "https://youtu.be/hexfY1QVm3E?is=SmyNUgW8hVgRDS60",
+      "archivo": ""
+    },
+    {
+      "titulo": {
+        "es": "México: dentro de la comunidad Menonita",
+        "en": "The Pope waves, live",
+        "fr": "Le pape salue en direct"
+      },
+      "texto": {
+        "es": "Reportaje de investigación grabado en México. Convivimos con una familia menonita, una de las comunidades más conservadoras y aisladas del mundo.",
+        "en": "Leo XIV drives past the Spanish parliament and waves to our camera.",
+        "fr": "Léon XIV passe devant le Congrès des députés et salue notre caméra."
+      },
+      "lugar": {
+        "es": "Zacatecas, México",
+        "en": "Madrid",
+        "fr": "Madrid"
+      },
+      "ano": "2024",
+      "programa": "TardeAR",
+      "duracion": "13:16",
+      "imagen": "fotos/img-0117-mxucfoex.jpg",
+      "enlace": "https://youtu.be/RNdSOO5ZzWI?is=yAA6MAzmXjwpzF0d",
+      "archivo": ""
+    },
+    {
+      "titulo": {
         "es": "Daniel Sancho: las exclusivas del caso",
         "en": "",
         "fr": ""
@@ -45,25 +91,25 @@ window.CONTENIDO = {
     },
     {
       "titulo": {
-        "es": "Hungría: un cerdo-oveja único en el mundo",
-        "en": "",
-        "fr": ""
+        "es": "DANA de Valencia: el testimonio más viral",
+        "en": "Picanya after the floods",
+        "fr": "Picanya après les inondations"
       },
       "texto": {
-        "es": "Reportaje de investigación grabado en Hungría. Descubrimos cómo se cría el mangalica, un cerdo-oveja único en el mundo.",
-        "en": "",
-        "fr": ""
+        "es": "Entrevista a Carmen en uno de los pueblos de Valencia arrasados por el agua. Suma 24,6 millones de reproducciones en Instagram.",
+        "en": "Interview with Carmen in one of the Valencia towns devastated by the water. 24.6 million views on Instagram.",
+        "fr": "Interview de Carmen dans l’une des communes de Valence ravagées par les eaux. 24,6 millions de vues sur Instagram."
       },
       "lugar": {
-        "es": "Hungría",
-        "en": "",
-        "fr": ""
+        "es": "Picanya, Valencia",
+        "en": "Picanya, Valencia",
+        "fr": "Picanya, Valence"
       },
       "ano": "2024",
       "programa": "TardeAR",
-      "duracion": "",
-      "imagen": "fotos/img-0120-mxucpvei.jpg",
-      "enlace": "https://youtu.be/y11zhRT2KZk?is=a-KlfV7Nx8Je2ufu",
+      "duracion": "0:50",
+      "imagen": "fotos/picanya.jpg",
+      "enlace": "https://www.instagram.com/reel/DB9WycYqOay/",
       "archivo": ""
     },
     {
@@ -91,48 +137,25 @@ window.CONTENIDO = {
     },
     {
       "titulo": {
-        "es": "El testimonio más viral de la DANA",
-        "en": "Picanya after the floods",
-        "fr": "Picanya après les inondations"
+        "es": "Hungría: un cerdo-oveja único en el mundo",
+        "en": "",
+        "fr": ""
       },
       "texto": {
-        "es": "Entrevista a Carmen en uno de los pueblos de Valencia arrasados por el agua. Suma 24,6 millones de reproducciones en Instagram.",
-        "en": "Interview with Carmen in one of the Valencia towns devastated by the water. 24.6 million views on Instagram.",
-        "fr": "Interview de Carmen dans l’une des communes de Valence ravagées par les eaux. 24,6 millions de vues sur Instagram."
+        "es": "Reportaje de investigación grabado en Hungría. Descubrimos cómo se cría el mangalica, un cerdo-oveja único en el mundo.",
+        "en": "",
+        "fr": ""
       },
       "lugar": {
-        "es": "Picanya, Valencia",
-        "en": "Picanya, Valencia",
-        "fr": "Picanya, Valence"
+        "es": "Hungría",
+        "en": "",
+        "fr": ""
       },
       "ano": "2024",
       "programa": "TardeAR",
-      "duracion": "0:50",
-      "imagen": "fotos/picanya.jpg",
-      "enlace": "https://www.instagram.com/reel/DB9WycYqOay/",
-      "archivo": ""
-    },
-    {
-      "titulo": {
-        "es": "México: dentro de la comunidad Menonita",
-        "en": "The Pope waves, live",
-        "fr": "Le pape salue en direct"
-      },
-      "texto": {
-        "es": "Reportaje de investigación grabado en México. Convivimos con una familia menonita, una de las comunidades más conservadoras y aisladas del mundo.",
-        "en": "Leo XIV drives past the Spanish parliament and waves to our camera.",
-        "fr": "Léon XIV passe devant le Congrès des députés et salue notre caméra."
-      },
-      "lugar": {
-        "es": "Zacatecas, México",
-        "en": "Madrid",
-        "fr": "Madrid"
-      },
-      "ano": "2024",
-      "programa": "TardeAR",
-      "duracion": "13:16",
-      "imagen": "fotos/img-0117-mxucfoex.jpg",
-      "enlace": "https://youtu.be/RNdSOO5ZzWI?is=yAA6MAzmXjwpzF0d",
+      "duracion": "",
+      "imagen": "fotos/img-0120-mxucpvei.jpg",
+      "enlace": "https://youtu.be/y11zhRT2KZk?is=a-KlfV7Nx8Je2ufu",
       "archivo": ""
     },
     {
@@ -165,7 +188,7 @@ window.CONTENIDO = {
       "ancho": 980,
       "alto": 1226,
       "pie": {
-        "es": "Horta Sud, Valencia, 2024",
+        "es": "La DANA de Valencia, 2024",
         "en": "Horta Sud, Valencia, 2024",
         "fr": "Horta Sud, Valence, 2024"
       },
@@ -176,22 +199,22 @@ window.CONTENIDO = {
       "ancho": 980,
       "alto": 1226,
       "pie": {
-        "es": "Plató de TardeAR, 2024",
+        "es": "En el plató de TardeAR, 2024",
         "en": "On the set of TardeAR, 2024",
         "fr": "Plateau de TardeAR, 2024"
       },
-      "credito": "@soyleticiaconc, @esthersa96"
+      "credito": ""
     },
     {
       "imagen": "fotos/plato.jpg",
       "ancho": 886,
       "alto": 1226,
       "pie": {
-        "es": "Plató de El Programa de AR, 2025",
+        "es": "El Programa de AR, 2025",
         "en": "On the set of El Programa de AR, 2025",
         "fr": "Plateau d’El Programa de AR, 2025"
       },
-      "credito": "@carlooshernandez"
+      "credito": ""
     }
   ],
   "infancia": [

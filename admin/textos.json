@@ -116,7 +116,7 @@
   },
   "servicios": {
     "titulo": {
-      "es": "Un periodista a los dos lados de la frontera",
+      "es": "Un periodista. Varios idiomas.",
       "en": "One journalist on both sides of the border",
       "fr": "Un journaliste des deux côtés de la frontière"
     },
@@ -132,7 +132,7 @@
         "fr": "Pour les médias espagnols"
       },
       "texto": {
-        "es": "Directos, conexiones y reportajes sobre la actualidad francesa, en español o en catalán. Vivo en Nantes.",
+        "es": "Directos, conexiones y reportajes sobre la actualidad francesa, en español o en catalán. Desde cualquier parte de Francia.",
         "en": "Live links and field reports on French news, in Spanish or Catalan. I live in Nantes.",
         "fr": "Directs, duplex et reportages sur l’actualité française, en espagnol ou en catalan. Je vis à Nantes."
       }
@@ -144,12 +144,12 @@
         "fr": "Espagne"
       },
       "para": {
-        "es": "Para medios franceses",
+        "es": "Para medios internacionales",
         "en": "For French newsrooms",
         "fr": "Pour les médias français"
       },
       "texto": {
-        "es": "Directos, reportajes y entrevistas sobre la actualidad española, en francés. Es la que he cubierto a diario para Cuatro y Telecinco.",
+        "es": "Directos, reportajes y entrevistas sobre la actualidad española en inglés, francés y español. Desde cualquier parte de España.",
         "en": "Live links, reports and interviews on Spanish news, in French. It is the beat I have covered daily for Cuatro and Telecinco.",
         "fr": "Directs, reportages et interviews sur l’actualité espagnole, en français. C’est celle que j’ai couverte au quotidien pour Cuatro et Telecinco."
       }
@@ -157,12 +157,12 @@
     "otros": [
       {
         "nombre": {
-          "es": "Coberturas en el extranjero",
+          "es": "Freelance en el extranjero",
           "en": "Assignments abroad",
           "fr": "Reportages à l’étranger"
         },
         "texto": {
-          "es": "Me desplazo a otros países y trabajo en francés, en inglés o en español.",
+          "es": "Me desplazo a otros países y trabajo como autónomo para medios de todo el mundo en francés, inglés y español.",
           "en": "I travel to other countries and work in French, English or Spanish.",
           "fr": "Je me déplace dans d’autres pays et je travaille en français, en anglais ou en espagnol."
         }
