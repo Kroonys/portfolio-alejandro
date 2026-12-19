@@ -61,7 +61,7 @@ window.CONTENIDO = {
       },
       "ano": "2024",
       "programa": "TardeAR",
-      "duracion": "13:16",
+      "duracion": "",
       "imagen": "fotos/img-0117-mxucfoex.jpg",
       "enlace": "https://youtu.be/RNdSOO5ZzWI?is=yAA6MAzmXjwpzF0d",
       "archivo": ""
@@ -73,7 +73,7 @@ window.CONTENIDO = {
         "fr": ""
       },
       "texto": {
-        "es": "Apodado como “el reportero de las exclusivas del Caso Sancho”, este es uno de los programas del caso más mediático de los últimos años.",
+        "es": "Apodado como “el reportero de las exclusivas del Caso Sancho”, este es uno de los programas del crimen más mediático de los últimos años.",
         "en": "",
         "fr": ""
       },
@@ -96,7 +96,7 @@ window.CONTENIDO = {
         "fr": "Picanya après les inondations"
       },
       "texto": {
-        "es": "Entrevista a Carmen en uno de los pueblos de Valencia arrasados por el agua. Suma 24,6 millones de reproducciones en Instagram.",
+        "es": "Entrevista a Carmen en uno de los pueblos de Valencia arrasados por el agua. El testimonio más viral de la DANA suma 30 millones de reproducciones.",
         "en": "Interview with Carmen in one of the Valencia towns devastated by the water. 24.6 million views on Instagram.",
         "fr": "Interview de Carmen dans l’une des communes de Valence ravagées par les eaux. 24,6 millions de vues sur Instagram."
       },
@@ -107,7 +107,7 @@ window.CONTENIDO = {
       },
       "ano": "2024",
       "programa": "TardeAR",
-      "duracion": "0:50",
+      "duracion": "",
       "imagen": "fotos/picanya.jpg",
       "enlace": "https://www.instagram.com/reel/DB9WycYqOay/",
       "archivo": ""
@@ -119,7 +119,7 @@ window.CONTENIDO = {
         "fr": ""
       },
       "texto": {
-        "es": "Reportaje de investigación grabado en Turquía. Varias españolas se someten a varias operaciones estéticas en un mismo día.",
+        "es": "Reportaje de investigación grabado en Turquía. Un grupo de españolas se someten a varias operaciones estéticas low cost en un mismo día.",
         "en": "",
         "fr": ""
       },
@@ -176,7 +176,7 @@ window.CONTENIDO = {
       },
       "ano": "2024",
       "programa": "TardeAR",
-      "duracion": "6:52",
+      "duracion": "",
       "imagen": "fotos/peru.jpg",
       "enlace": "https://youtu.be/fxP3iPmKsJk?is=v4N8_DaX04_XV-7_",
       "archivo": ""
