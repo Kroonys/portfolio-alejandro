@@ -210,7 +210,7 @@ window.CONTENIDO = {
       "ancho": 980,
       "alto": 1226,
       "pie": {
-        "es": "La DANA de Valencia, 2024",
+        "es": "TardeAR, 2024",
         "en": "Horta Sud, Valencia, 2024",
         "fr": "Horta Sud, Valence, 2024"
       },
@@ -224,6 +224,39 @@ window.CONTENIDO = {
         "es": "TardeAR, 2024",
         "en": "On the set of TardeAR, 2024",
         "fr": "Plateau de TardeAR, 2024"
+      },
+      "credito": ""
+    },
+    {
+      "imagen": "fotos/img-6228-mxuhpey8.jpg",
+      "ancho": 1206,
+      "alto": 1629,
+      "pie": {
+        "es": "Cuatro al día, 2020",
+        "en": "",
+        "fr": ""
+      },
+      "credito": ""
+    },
+    {
+      "imagen": "fotos/img-6226-mxuhoyjr.jpg",
+      "ancho": 1002,
+      "alto": 1489,
+      "pie": {
+        "es": "Cuatro al día, 2019",
+        "en": "",
+        "fr": ""
+      },
+      "credito": ""
+    },
+    {
+      "imagen": "fotos/img-6229-mxuhpxbx.jpg",
+      "ancho": 1206,
+      "alto": 1845,
+      "pie": {
+        "es": "Betevé, 2014",
+        "en": "",
+        "fr": ""
       },
       "credito": ""
     }
