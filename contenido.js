@@ -279,7 +279,7 @@ window.CONTENIDO = {
         "en": "With the La mirada crítica microphone",
         "fr": "Avec le micro de La mirada crítica"
       },
-      "ano": "2026",
+      "ano": "2027",
       "imagen": "fotos/retrato.jpg",
       "enlace": "https://youtu.be/cGPjm4ok5HE?feature=shared",
       "archivo": ""
